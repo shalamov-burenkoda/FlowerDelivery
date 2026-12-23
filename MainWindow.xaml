@@ -1,0 +1,15 @@
+﻿<Window x:Class="FlowerDelivery.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:FlowerDelivery.ViewModels"
+        xmlns:uc="clr-namespace:FlowerDelivery.Views.UserControls"
+        Title="Электронная система доставки цветов" Height="600" Width="900">
+
+    <Window.DataContext>
+        <vm:OrderViewModel/>
+    </Window.DataContext>
+
+    <Grid>
+        <uc:OrderListView />
+    </Grid>
+</Window>
